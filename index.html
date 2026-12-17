@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>期末</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+	<h1>角色應援與動態牆</h1>
+
+	<!-- 1. 主視覺輪播 + 控制按鈕 -->
+	<div class="hero-card">
+		<div id="status-text">輪播狀態：播放中</div>
+		<img id="carousel-img" alt="輪播主視覺">
+		<div class="btn-group">
+			<button onclick="toggleCarousel()" id="toggle-btn">暫停輪播</button>
+			<button onclick="nextImg()">下一張</button>
+		</div>
+	</div>
+
+	<!-- 2. 滑鼠互動區 -->
+	<div class="hover-card">
+		<h2>滑鼠摸摸互動區</h2>
+		<p id="quote">把滑鼠移到圖片上看看變化！</p>
+		<img id="hover-img" src="https://tseng071108-blip.github.io/ncyu1209/阿爾敏.jpg" alt="互動角色">
+	</div>
+
+	<!-- 3. 應援留言板（改自公佈欄） -->
+	<div class="board-card">
+		<h2>粉絲應援留言板</h2>
+		<input type="text" id="nickname" placeholder="輸入你的暱稱">
+		<textarea id="message" rows="3" placeholder="寫下你想說的話..."></textarea>
+		<button id="post-btn">發佈應援</button>
+
+		<div id="board-list">
+			<div class="post">
+				<h3>系統管理員</h3>
+				<p>歡迎來到應援牆，快來留下第一筆訊息吧！</p>
+			</div>
+		</div>
+	</div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
